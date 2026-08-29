@@ -8,6 +8,7 @@ TagManager:
   - obstacle
   - map_obstacle
   - bullet
+  - map_barriers
   layers:
   - Default
   - TransparentFX

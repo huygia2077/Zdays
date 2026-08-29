@@ -296,8 +296,6 @@ MonoBehaviour:
   zPoints: 2
   effect: {fileID: 6955351085398593473}
   damaged_blood: {fileID: 5586444575461195305, guid: f63b17445c6d27e4087b043c5273382c, type: 3}
-  pointsManager: {fileID: 0}
-  spawnerManager: {fileID: 0}
 --- !u!114 &-309475249483442624
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -579,11 +577,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -7561113526181806574, guid: 949104781b0a71d45a68e29f53840737, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.95524216
+      value: 0.9552421
       objectReference: {fileID: 0}
     - target: {fileID: -7561113526181806574, guid: 949104781b0a71d45a68e29f53840737, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.29582506
+      value: 0.29582524
       objectReference: {fileID: 0}
     - target: {fileID: -7552582706839291426, guid: 949104781b0a71d45a68e29f53840737, type: 3}
       propertyPath: m_LocalPosition.x
@@ -591,7 +589,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -7552582706839291426, guid: 949104781b0a71d45a68e29f53840737, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.46
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -7552582706839291426, guid: 949104781b0a71d45a68e29f53840737, type: 3}
       propertyPath: m_LocalPosition.z
@@ -647,7 +645,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -1419096182973375505, guid: 949104781b0a71d45a68e29f53840737, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.000000923872
+      value: 0.0000007748604
       objectReference: {fileID: 0}
     - target: {fileID: 2128221286410264077, guid: 949104781b0a71d45a68e29f53840737, type: 3}
       propertyPath: m_LocalScale.x

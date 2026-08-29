@@ -537,7 +537,7 @@ ScriptedImporter:
     - {x: 35, y: 36}
     tessellationDetail: 0
     uvTransform: {x: 4, y: 364}
-    spritePosition: {x: 141, y: 170}
+    spritePosition: {x: 144, y: 179}
   - name: body
     originalName: 
     pivot: {x: 0.5, y: 0.5}
@@ -953,7 +953,7 @@ ScriptedImporter:
     - {x: 33, y: 34}
     tessellationDetail: 0
     uvTransform: {x: 4, y: 242}
-    spritePosition: {x: 107, y: 204}
+    spritePosition: {x: 110, y: 213}
   - name: right_arm
     originalName: 
     pivot: {x: 0.5, y: 0.5}
@@ -1471,7 +1471,7 @@ ScriptedImporter:
     - {x: 37, y: 38}
     tessellationDetail: 0
     uvTransform: {x: 4, y: 4}
-    spritePosition: {x: 258, y: 63}
+    spritePosition: {x: 261, y: 72}
   - name: left_arm
     originalName: 
     pivot: {x: 0.5, y: 0.5}
@@ -2083,7 +2083,7 @@ ScriptedImporter:
     - {x: 41, y: 42}
     tessellationDetail: 0
     uvTransform: {x: 101, y: 4}
-    spritePosition: {x: 48, y: 63}
+    spritePosition: {x: 51, y: 72}
   spriteImportData: []
   rigSpriteImportData: []
   sharedRigSpriteImportData: []
@@ -2224,11 +2224,11 @@ ScriptedImporter:
     allowsAlphaSplitting: 0
     androidETC2FallbackOverride: 0
   - name: Standalone
-    overridden: 0
+    overridden: 1
     ignorePlatformSupport: 0
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 12
     textureCompression: 1
     compressionQuality: 50
     forceMaximumCompressionQuality_BC6H_BC7: 0
@@ -2311,10 +2311,20 @@ ScriptedImporter:
   resliceFromLayer: 0
   pSDLayerImportSetting: []
   psdLayers:
+  - name: Group 1
+    spriteName: 
+    isGroup: 1
+    parentIndex: -1
+    spriteID: d1c2e6d73e038a04a859b7a9dc3a1072
+    layerID: 9
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
   - name: Layer 2
     spriteName: Layer 2
     isGroup: 0
-    parentIndex: -1
+    parentIndex: 0
     spriteID: 7a291615abe977443ba5c965c41cfd80
     layerID: 7
     mosaicPosition: {x: 4, y: 364}
@@ -2324,7 +2334,7 @@ ScriptedImporter:
   - name: body
     spriteName: body
     isGroup: 0
-    parentIndex: -1
+    parentIndex: 0
     spriteID: b7047de791bf6f14a8e484df41c2eb33
     layerID: 6
     mosaicPosition: {x: 4, y: 242}
@@ -2334,7 +2344,7 @@ ScriptedImporter:
   - name: right_arm
     spriteName: right_arm
     isGroup: 0
-    parentIndex: -1
+    parentIndex: 0
     spriteID: 6dcf38ef76d1db54ca47d8c0d3616df4
     layerID: 5
     mosaicPosition: {x: 4, y: 4}
@@ -2344,18 +2354,28 @@ ScriptedImporter:
   - name: left_arm
     spriteName: left_arm
     isGroup: 0
-    parentIndex: -1
+    parentIndex: 0
     spriteID: 7389bf3675840e54aa8bcea9796f94a1
     layerID: 4
     mosaicPosition: {x: 101, y: 4}
     flatten: 0
     isImported: 1
     isVisible: 1
+  - name: Layer 3
+    spriteName: 
+    isGroup: 0
+    parentIndex: -1
+    spriteID: bbb2184f13fff7443918705f0ba183d9
+    layerID: 11
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
   mosaicPSDLayers: []
   rigPSDLayers: []
   sharedRigPSDLayers: []
   importFileNodeState: 1
-  platformSettingsDirtyTick: 639142195936215409
+  platformSettingsDirtyTick: 639236244823690730
   spriteSizeExpandChanged: 0
   generateGOHierarchy: 0
   textureAssetName: 
