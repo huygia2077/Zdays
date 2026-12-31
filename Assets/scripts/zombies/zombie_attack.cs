@@ -27,8 +27,15 @@ public class zombie_attack : MonoBehaviour
     // Deal damage
     public void dealAttackDamage()
     {
-        foreach (GameObject obj in attackableObjects)
+        for (int i = attackableObjects.Count - 1; i >= 0; i--)
         {
+            GameObject obj = attackableObjects[i];
+            if (obj == null)
+            {
+                attackableObjects.RemoveAt(i);
+                continue;
+            }
+
             healthInterface health = obj.GetComponentInParent<healthInterface>();
             if (health != null)
             {

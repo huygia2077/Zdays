@@ -909,8 +909,8 @@ ScriptedImporter:
     spriteBone:
     - name: bone_11
       guid: f2c3eb6c7740395459aadffa7e4315ed
-      position: {x: 70.2276, y: 0.0000027979925, z: 0}
-      rotation: {x: 0, y: 0, z: -0.2853186, w: 0.95843273}
+      position: {x: 70.22763, y: -0.000021280839, z: 0}
+      rotation: {x: 0, y: 0, z: -0.28531867, w: 0.9584327}
       length: 74.263954
       parentId: 1
       color:
@@ -919,17 +919,17 @@ ScriptedImporter:
     - name: bone_10
       guid: 1841781705b319044bd12006299f7659
       position: {x: 51.044716, y: 76.340294, z: 0}
-      rotation: {x: 0, y: 0, z: 0.29582557, w: 0.955242}
-      length: 70.22762
+      rotation: {x: 0, y: 0, z: 0.29582572, w: 0.955242}
+      length: 70.22759
       parentId: 3
       color:
         serializedVersion: 2
         rgba: 4294902015
     - name: bone_13
       guid: 1d50c37a29d782249b32d281f3767a0b
-      position: {x: 74.26393, y: 0.000013840866, z: 0}
-      rotation: {x: 0, y: 0, z: 0.00000026252079, w: 1}
-      length: 31.752014
+      position: {x: 74.26392, y: -0.000008759572, z: 0}
+      rotation: {x: 0, y: 0, z: 0.00000020539375, w: 1}
+      length: 31.752016
       parentId: 0
       color:
         serializedVersion: 2
@@ -2084,17 +2084,17 @@ ScriptedImporter:
     - name: bone_10
       guid: 1841781705b319044bd12006299f7659
       position: {x: 51.04471, y: 76.340294, z: 0}
-      rotation: {x: 0, y: 0, z: 0.29582557, w: 0.955242}
-      length: 70.227615
+      rotation: {x: 0, y: 0, z: 0.2958257, w: 0.955242}
+      length: 70.22759
       parentId: 0
       color:
         serializedVersion: 2
         rgba: 4294902015
     - name: bone_11
       guid: f2c3eb6c7740395459aadffa7e4315ed
-      position: {x: 70.22761, y: 0.000017773735, z: 0}
-      rotation: {x: 0, y: 0, z: -0.28531858, w: 0.95843273}
-      length: 74.26396
+      position: {x: 70.22761, y: -0.000012623009, z: 0}
+      rotation: {x: 0, y: 0, z: -0.28531867, w: 0.95843273}
+      length: 74.263954
       parentId: 4
       color:
         serializedVersion: 2
@@ -2110,8 +2110,8 @@ ScriptedImporter:
         rgba: 4278223103
     - name: bone_13
       guid: 1d50c37a29d782249b32d281f3767a0b
-      position: {x: 74.263954, y: 0.000009785777, z: 0}
-      rotation: {x: 0, y: 0, z: 0.00000023395728, w: 1}
+      position: {x: 74.26395, y: -0.000006541515, z: 0}
+      rotation: {x: 0, y: 0, z: 0.00000022240005, w: 1}
       length: 31.752016
       parentId: 5
       color:
@@ -2156,7 +2156,7 @@ ScriptedImporter:
       order: 0
     dimension: {x: 0, y: 0}
     characterGroups: []
-    pivot: {x: 0.5, y: 0.69}
+    pivot: {x: 0.5, y: 0.66}
     boneReadOnly: 0
   platformSettings:
   - name: DefaultTexturePlatform
@@ -2233,7 +2233,7 @@ ScriptedImporter:
     androidETC2FallbackOverride: 0
   mosaicLayers: 1
   characterMode: 1
-  documentPivot: {x: 0.5, y: 0.69}
+  documentPivot: {x: 0.5, y: 0.66}
   documentAlignment: 9
   importHiddenLayers: 0
   layerMappingOption: 2

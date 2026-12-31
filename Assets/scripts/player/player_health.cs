@@ -16,6 +16,7 @@ public class player_health : MonoBehaviour, healthInterface
     public void takeDamage(float damage)
     {
         currentHealth -= damage;
+        Debug.Log("Player took damage: " + damage + ", current health: " + currentHealth);
     }
 
     void Update()

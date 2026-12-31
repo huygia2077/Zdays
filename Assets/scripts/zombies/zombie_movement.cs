@@ -104,6 +104,7 @@ public class zombie_movement : MonoBehaviour
         if (other.CompareTag("Player") || other.CompareTag("obstacle"))
         {
             objectsInRange.Add(other.gameObject);
+            Debug.Log("Object in range: " + other.gameObject.name);
         }
     }
     private void OnTriggerExit2D(Collider2D other)
