@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5e6fedc2472449cead18ef23b5cb30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrarySourceAsset
+  m_Library:
+  - m_Name: head
+    m_Hash: 670299804
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: default
+      m_Hash: 593363167
+      m_Sprite: {fileID: -1233922611312187048, guid: b3090a57aa9bb1146bba5e6c0349a698, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: -8396097942478906288, guid: cc9165b7e20fb5c44948e819f7691da7, type: 3}
+    m_FromMain: 1
+    m_EntryOverrideCount: 1
+  - m_Name: body
+    m_Hash: 463997874
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: default
+      m_Hash: 593363167
+      m_Sprite: {fileID: 1199101257946170277, guid: b3090a57aa9bb1146bba5e6c0349a698, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: -6261896011227598708, guid: cc9165b7e20fb5c44948e819f7691da7, type: 3}
+    m_FromMain: 1
+    m_EntryOverrideCount: 1
+  - m_Name: right_arm
+    m_Hash: 627918156
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: default
+      m_Hash: 593363167
+      m_Sprite: {fileID: -8855192933862704417, guid: b3090a57aa9bb1146bba5e6c0349a698, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 7277449605547128289, guid: cc9165b7e20fb5c44948e819f7691da7, type: 3}
+    m_FromMain: 1
+    m_EntryOverrideCount: 1
+  - m_Name: left_arm
+    m_Hash: 493231077
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: default
+      m_Hash: 593363167
+      m_Sprite: {fileID: -6943586419916867335, guid: b3090a57aa9bb1146bba5e6c0349a698, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 8705692240629600183, guid: cc9165b7e20fb5c44948e819f7691da7, type: 3}
+    m_FromMain: 1
+    m_EntryOverrideCount: 1
+  m_PrimaryLibraryGUID: d0ea455a0d0b9454380117b039c75eaa
+  m_ModificationHash: 639344197656588947
+  m_Version: 1
